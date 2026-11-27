@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="neon">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALBUM KENANGAN AREA_23</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas><div class="glow" id="glow"></div>
+<div class="drop" id="drop">Lepas foto di sini</div>
+
+<div id="intro">
+  <h2 aria-label="AREA_23" id="introTitle"></h2>
+  <p>Album kenangan kita</p>
+  <button id="enter">Buka album</button>
+</div>
+
+<header class="hero" id="hero">
+  <div class="fl a"></div><div class="fl b"></div><div class="fl c"></div><div class="fl d"></div>
+  <p class="hero-sub">Setiap foto menyimpan satu cerita</p>
+  <h1 class="title" id="title" title="Klik untuk kejutan"><span>ALBUM KENANGAN</span><span class="area">AREA_23</span></h1>
+  <p class="hero-note">Tempat kita menyimpan tawa, perjalanan, dan hari-hari yang tidak akan terulang.</p>
+  <div class="stats"><div><b id="sf">0</b>foto</div><div><b id="sa">0</b>album</div><div><b id="sl">0</b>suka</div></div>
+</header>
+
+<nav class="toolbar" aria-label="Pengaturan album">
+  <div class="grp" id="themes" role="group" aria-label="Tema">
+    <button class="pill" data-t="polaroid">Polaroid</button><button class="pill" data-t="neon">Neon</button><button class="pill" data-t="film">Film</button><button class="pill" data-t="pastel">Scrapbook</button>
+  </div>
+  <div class="grp" id="views" role="group" aria-label="Tampilan">
+    <button class="pill" data-v="grid">Grid</button><button class="pill" data-v="masonry">Kolase</button><button class="pill" data-v="flow">3D</button>
+  </div>
+  <div class="grp" id="filters" role="group" aria-label="Album"></div>
+  <div class="grp">
+    <input id="q" type="search" placeholder="Cari foto..." aria-label="Cari foto">
+    <button class="pill" id="play">Slideshow</button>
+    <label class="pill solid" style="cursor:pointer">+ Foto<input type="file" id="file" accept="image/*" multiple hidden></label>
+  </div>
+</nav>
+
+<main class="gallery" id="gallery"></main>
+<div class="flownav"><button id="fp" aria-label="Sebelumnya">&#8249;</button><button id="fn" aria-label="Berikutnya">&#8250;</button></div>
+
+<section class="pesan">
+  <h2>Pesan & kesan</h2>
+  <p>Tinggalkan satu kalimat untuk AREA_23. Tersimpan di perangkat ini.</p>
+  <div class="form"><input id="nm" placeholder="Nama kamu" maxlength="24"><textarea id="ms" placeholder="Tulis kenanganmu..." maxlength="140" rows="1"></textarea><button class="pill solid" id="kirim">Tempel pesan</button></div>
+  <div class="notes" id="notes"></div>
+</section>
+<footer class="foot">AREA_23 &middot; dibuat dengan kenangan</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="x" aria-label="Tutup" id="lx">&times;</button>
+  <button class="nav" id="lp" aria-label="Sebelumnya">&#8249;</button>
+  <figure>
+    <div class="lbimg" id="lbimg"></div>
+    <div class="bar" id="bar"><i></i></div>
+    <figcaption><strong id="lt"></strong><span id="lm"></span></figcaption>
+    <div class="acts"><button id="lh">Suka</button><button id="lplay">Putar otomatis</button><a id="ld" download>Unduh</a></div>
+  </figure>
+  <button class="nav" id="ln" aria-label="Berikutnya">&#8250;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
