@@ -111,13 +111,6 @@ addEventListener("dragleave",()=>{if(--dc<=0)$("#drop").classList.remove("on")})
 addEventListener("dragover",e=>e.preventDefault());
 addEventListener("drop",e=>{e.preventDefault();dc=0;$("#drop").classList.remove("on");tambah(e.dataTransfer.files)});
 
-/* Pesan & kesan */
-const warna=["#fff3a8","#ffc4dd","#bfe9ff","#c9f2c7","#e5d0ff"];
-let notes=get("a23n",[{n:"Rina",m:"Jam kosong paling juara. Kangen banget!"},{n:"Dimas",m:"Naik gunung bareng itu momen terbaik."},{n:"Sari",m:"Terima kasih sudah jadi keluarga kedua."}]);
-function rn(){$("#notes").innerHTML=notes.map((x,i)=>`<div class="note" style="--bgc:${warna[i%5]};--rot:${(i*5%7)-3}deg">${x.m.replace(/</g,"&lt;")}<b>— ${x.n.replace(/</g,"&lt;")}</b></div>`).join("")}
-$("#kirim").onclick=e=>{const n=$("#nm").value.trim(),m=$("#ms").value.trim();if(!n||!m){(n?$("#ms"):$("#nm")).focus();return}notes.unshift({n,m});set("a23n",notes.slice(0,30));$("#nm").value=$("#ms").value="";rn();burst(e.clientX,e.clientY,36)};
-rn();
-
 /* Hero: parallax mouse, glow, klik judul */
 const gl=$("#glow");addEventListener("mousemove",e=>{gl.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;$$(".fl").forEach(f=>{const d=+getComputedStyle(f).getPropertyValue("--d");f.style.transform=`translate(${x*d*-2}px,${y*d*-2}px) rotate(${d/2}deg)`})});
 const FOTO_HERO=["foto/pantai-selfie-2.jpg","foto/kompak-kaos-biru.jpg","foto/tenda-biru.jpg","foto/kompak-busana-2.jpg"];
